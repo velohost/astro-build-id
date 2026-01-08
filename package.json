@@ -1,0 +1,43 @@
+{
+  "name": "astro-build-id",
+  "version": "1.0.0",
+  "description": "Deterministic build identifier output for Astro sites",
+  "homepage": "https://velohost.co.uk/plugins/astro-build-id/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/velohost/astro-build-id.git"
+  },
+  "bugs": {
+    "url": "https://github.com/velohost/astro-build-id/issues"
+  },
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "withastro",
+    "astro-integration",
+    "build",
+    "build-id",
+    "deploy",
+    "cache",
+    "static-site"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc"
+  },
+  "peerDependencies": {
+    "astro": "^4.0.0 || ^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "typescript": "^5.0.0"
+  }
+}
