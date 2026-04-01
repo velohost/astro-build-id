@@ -212,13 +212,15 @@ v1 intentionally stays minimal.
 
 ## License
 
-MIT
+MIT License
+
+Copyright (c) 2026 Velohost UK Limited
 
 ---
 
 ## Author
 
-Built and maintained by **Velohost**  
+Built and maintained by **Velohost UK Limited**  
 https://velohost.co.uk/
 
 Project homepage:  
