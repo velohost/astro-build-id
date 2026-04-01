@@ -5,10 +5,10 @@
   "homepage": "https://velohost.co.uk/plugins/astro-build-id/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/velohost-uk-limited/astro-build-id.git"
+    "url": "git+https://github.com/velohost/astro-build-id.git"
   },
   "bugs": {
-    "url": "https://github.com/velohost-uk-limited/astro-build-id/issues"
+    "url": "https://github.com/velohost/astro-build-id/issues"
   },
   "license": "MIT",
   "author": "Velohost UK Limited",
